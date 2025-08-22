@@ -1,0 +1,16 @@
+{
+  "name": "hospital-pacientes",
+  "version": "1.0.0",
+  "description": "Proyecto de gestión de pacientes para practicar bucles for y while",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": ["typescript","hospital","pacientes","bucles"],
+  "author": "TuNombre",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.2.2"
+  }
+}
